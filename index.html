@@ -43,7 +43,33 @@ body>.panel:nth-of-type(2)>strong{flex:0 0 auto;font-size:13px}
 .player-controls .icon-control:active{background:#3b4762;transform:scale(.94);color:#b9c5eb}
 .player-controls .icon-control svg{display:block;width:21px;height:21px;flex:0 0 21px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .player-controls .icon-control svg .filled{fill:currentColor;stroke:none}
-.brand-name{display:inline-flex;align-items:baseline;gap:3px;font-size:23px;font-weight:800;letter-spacing:1.5px;line-height:1;background:linear-gradient(105deg,#eef2ff 0%,#bdcafa 48%,#c9bfff 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 2px 14px #9baeff24}.brand-tiger{color:#dce6ff;background:linear-gradient(180deg,#f0f4ff 0%,#b8c8f5 100%);-webkit-background-clip:text;background-clip:text}.brand-music{color:#c7c4ff;background:linear-gradient(180deg,#d9d3ff 0%,#aab7f4 100%);-webkit-background-clip:text;background-clip:text}@media(max-height:700px){.brand-name{font-size:21px;letter-spacing:1.3px}}@media(max-width:360px){.brand-name{font-size:21px;letter-spacing:1px}}</style></head><body>
+.brand-name{display:inline-flex;align-items:baseline;gap:3px;font-size:23px;font-weight:800;letter-spacing:1.5px;line-height:1;background:linear-gradient(105deg,#eef2ff 0%,#bdcafa 48%,#c9bfff 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 2px 14px #9baeff24}.brand-tiger{color:#dce6ff;background:linear-gradient(180deg,#f0f4ff 0%,#b8c8f5 100%);-webkit-background-clip:text;background-clip:text}.brand-music{color:#c7c4ff;background:linear-gradient(180deg,#d9d3ff 0%,#aab7f4 100%);-webkit-background-clip:text;background-clip:text}@media(max-height:700px){.brand-name{font-size:21px;letter-spacing:1.3px}}@media(max-width:360px){.brand-name{font-size:21px;letter-spacing:1px}}
+/* Playful, friendly Tiger-Cow wordmark */
+.brand-name{
+  display:inline-flex;align-items:baseline;gap:2px;
+  font-family:ui-rounded,"Arial Rounded MT Bold","PingFang SC",system-ui,sans-serif;
+  font-size:24px;font-weight:950;letter-spacing:.5px;line-height:1;
+  -webkit-text-stroke:.25px currentColor;
+}
+.brand-tiger{
+  display:inline-block;color:#ffbd59;
+  text-shadow:0 2px 0 #a85b2b,0 3px 8px #ffad4a35;
+  transform:rotate(-3deg);
+}
+.brand-cow{
+  display:inline-block;color:#79dfbd;
+  text-shadow:0 2px 0 #287e70,0 3px 8px #69e0c035;
+  transform:rotate(3deg);
+}
+.brand-music{
+  display:inline-block;margin-left:4px;
+  color:#ffe3a1;font-size:.68em;font-weight:850;letter-spacing:1px;
+  text-shadow:0 2px 7px #ffc96b30;
+  transform:translateY(-1px);
+}
+@media(max-height:700px){.brand-name{font-size:22px}}
+@media(max-width:360px){.brand-name{font-size:22px;letter-spacing:0}}
+</style></head><body>
 <h1 class="brand-logo"><img src="./icon.png" alt="虎牛音乐 Logo"><span class="brand-name"><span class="brand-tiger">虎牛</span><span class="brand-music">音乐</span></span></h1><div class="search-area" id="searchArea"><div class="private-toolbar"><label class="search-compact"><span aria-hidden="true">⌕</span><input id="playlistSearch" type="search" placeholder="搜歌名 / 歌手 / 专辑" aria-label="搜索歌曲、歌手或专辑" autocomplete="off"><button type="button" class="search-dismiss" id="searchDismiss" aria-label="收起搜索结果" title="返回播放器">×</button></label><button class="toolbar-manage" onclick="openPlaylistSheet()" aria-label="打开歌单" title="歌单"><span aria-hidden="true">♫</span><span>歌单</span></button><button class="toolbar-manage" onclick="openLibrarySheet()" aria-label="管理音乐库" title="管理音乐库"><span aria-hidden="true">☷</span><span>管理</span></button></div><div id="searchResults" class="search-results" hidden><ul id="searchResultList"></ul></div></div>
 <div class="panel" id="playerPanel"><div id="cover"><img src="./icon.png" alt="虎牛音乐图标"></div><div id="song">尚未选择歌曲</div><div id="artist">请导入你的音乐文件夹</div><audio id="audio" preload="metadata"></audio>
 <div class="player-progress"><span id="currentTime">0:00</span><input id="seekBar" type="range" min="0" max="1000" value="0" aria-label="播放进度"><span id="totalTime">0:00</span></div>
