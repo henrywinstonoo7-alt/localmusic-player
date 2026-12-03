@@ -1,0 +1,14 @@
+
+{
+  "name": "虎牛音乐播放器",
+  "short_name": "虎牛音乐",
+  "description": "小虎和小牛陪你听音乐，支持本地歌曲和LRC同步歌词",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#10131c",
+  "theme_color": "#5865f2",
+  "lang": "zh-CN",
+  "icons": [{"src": "./icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}]
+}
