@@ -1,4 +1,4 @@
-const CACHE_NAME='tiger-cow-music-v39';
+const CACHE_NAME='tiger-cow-music-v40';
 const FILES=['./','./index.html','./manifest.webmanifest','./icon.png','./logo.webp'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE_NAME).then(c=>c.addAll(FILES)));self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE_NAME).map(k=>caches.delete(k)))));self.clients.claim()});
